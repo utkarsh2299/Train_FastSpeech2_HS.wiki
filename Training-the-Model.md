@@ -8,11 +8,11 @@ Wave files can be processed at 48 KHz or 22.05 KHz. It is important that based o
 
 Downsampling audio files to 22050 Hz (required if training systems with audio files at 22.05 kHz)-- for all files in a directory:
 
-**_**for f in *.wav; do sox -S $f -r 22050 "<output_folder>/$f"; done**_**
+****_**for f in *.wav; do sox -S $f -r 22050 "<output_folder>/$f"; done**_****
 
 [optional] Trim initial and final SIL from wavfiles (parameters can be modified to suit a particular dataset):
 
-_**for file in *.wav; do sox "$file" "<output_folder>/${file%.wav}.wav" silence 1 0.01 0.05% reverse silence 1 0.01 0.05% reverse; done**_
+**_**for file in *.wav; do sox "$file" "<output_folder>/${file%.wav}.wav" silence 1 0.01 0.05% reverse silence 1 0.01 0.05% reverse; done**_**
 
 
 [optional] Normalize audio files:

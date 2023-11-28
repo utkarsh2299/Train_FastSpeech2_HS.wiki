@@ -17,6 +17,6 @@ Downsampling audio files to 22050 Hz (required if training systems with audio fi
 
 [optional] Normalize audio files:
 
-_**for f in *.wav; do sox --norm $f <output_folder>/$f; done**_
+**_**for f in *.wav; do sox --norm $f <output_folder>/$f; done**_**
 
 Visualise wav files: wavesurfer, audacity (sudo apt-get install <package_name>)

@@ -14,3 +14,6 @@ train_hindimale_00001 prasidd kabIr aधyEtA, puruषottam agrawAl kA yah शo�
 train_hindimale_00002 kintu Aधunik pAqडitya, na sirf Ek brAhmaण rAmAnaqd kE, Ek julAhE kabIr kA guru honE sE, balki donoq kE samkAlIn honE sE BI, inkAr kartA hऐ.
 
 Use **_get_phone_text_mono_** (_generate_phone_text.sh_ file)folder to convert character-based text to phone-based text for Indian languages. It is important to clean the data to remove noise in the text. Ex: (), convert numbers and abbreviations to text, replace “hyphen” with space, etc. 
+
+For Indian English text: Use G2P rules (https://github.com/Kyubyong/g2p) and then map phones to CLS. Use get_phone_text_IE folder to convert character-based text to phone-based text for English.
+There is a dictionary of  English words with Indian English pronunciations (which may need corrections for certain words). So this dictionary can be used and only for out of vocabulary words or new words, [Kyubyong](https://github.com/Kyubyong/g2p) G2P rules can be used

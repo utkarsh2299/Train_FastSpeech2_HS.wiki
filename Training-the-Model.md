@@ -1,5 +1,8 @@
 Welcome to the Train_FastSpeech2_HS.
 
+
+Basic Commands:
+
 Details about wavfile:
 
 _**soxi <wavfile>**_

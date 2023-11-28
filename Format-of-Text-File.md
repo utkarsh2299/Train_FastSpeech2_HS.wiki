@@ -12,3 +12,5 @@ Text file (phone-based):
 
 train_hindimale_00001 prasidd kabIr aधyEtA, puruषottam agrawAl kA yah शoध AlEख, us rAmAnaqd kI खoj kartA hऐ.
 train_hindimale_00002 kintu Aधunik pAqडitya, na sirf Ek brAhmaण rAmAnaqd kE, Ek julAhE kabIr kA guru honE sE, balki donoq kE samkAlIn honE sE BI, inkAr kartA hऐ.
+
+Use **_get_phone_text_mono_** (_generate_phone_text.sh_ file)folder to convert character-based text to phone-based text for Indian languages. It is important to clean the data to remove noise in the text. Ex: (), convert numbers and abbreviations to text, replace “hyphen” with space, etc. 

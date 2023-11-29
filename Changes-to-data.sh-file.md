@@ -1,4 +1,4 @@
-In local/data.sh, change dev and eval set divisions (line numbers 79-82):
+In _local/data.sh_, change dev and eval set divisions (line numbers 79-82):
 
 Generally 50-100 sentences are kept aside as evaluation. 10% of the remaining data is validation.
 
@@ -12,4 +12,4 @@ Generally 50-100 sentences are kept aside as evaluation. 10% of the remaining da
 
 >>  	n=$(( $(wc -l < data/train/wav.scp) - 150 ))
 
->______>utils/subset_data_dir.sh --first data/train ${n} data/${train_set}
+>> utils/subset_data_dir.sh --first data/train ${n} data/${train_set}

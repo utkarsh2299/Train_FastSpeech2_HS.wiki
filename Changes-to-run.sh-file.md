@@ -8,4 +8,8 @@ You can modify token_type to ["char", "bpe", "word", "phn"]. “bpe” requires 
 
 _--cleaner tacotron to --cleaner None_ (as cleaner customised to ljspeech data)
 
-For Fastspeech2, ensure that train_config=conf/tuning/train_fastspeech2.yaml and inference_config=conf/tuning/decode_fastspeech.yaml
+For Fastspeech2, ensure that 
+
+_train_config=conf/tuning/train_fastspeech2.yaml and_
+
+_inference_config=conf/tuning/decode_fastspeech.yaml_

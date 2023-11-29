@@ -10,6 +10,6 @@ _--cleaner tacotron to --cleaner None_ (as cleaner customised to ljspeech data)
 
 For Fastspeech2, ensure that 
 
-_train_config=conf/tuning/train_fastspeech2.yaml and_
+_train_config=conf/tuning/train_fastspeech2.yaml_
 
 _inference_config=conf/tuning/decode_fastspeech.yaml_

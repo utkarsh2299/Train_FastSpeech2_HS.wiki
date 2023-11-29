@@ -18,7 +18,6 @@ train_hindimale_00001 /tts/utkarsh/tts_database_22050Hz/Hindi/mono/male/train_hi
 
 `cut -d " " -f1 text | awk '{print $1 " /tts/utkarsh/tts_database_22050Hz/Gujarati/mono/male/" $1 ".wav"}' >wav.scp`
 
-[Make sure for wav.scp command, it doesn't take the  “ ”  (web's curly double quotes). Please enter/replace " " explicitly...]
 
 **utt2spk**:
 train_gujaratimale_02799 gujaratimale

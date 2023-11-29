@@ -7,10 +7,12 @@ In the current working directory
 In _data/train_, create the following 4 files (Kaldi style): **text, wav.scp, utt2spk, spk2utt**
 
 **text** (example of character-based text shown):
+
 train_gujaratimale_02799 ગામા રે રેડિયેશન વડે તેમણે ટીન પેકડ ફુડને સ્ટરીલાઈઝ કર્યા.
 train_gujaratimale_02800 એ વગેરે વગેરે ઋષિઓએ, જ્યારે માર્કંડેયને ત્યાં પધાર્યા, ત્યારે માર્કંડેયે તો એમના ચરણકમળમાં શીશ ઝુકાવી દીધું.
 
 **wav.scp**:
+
 train_gujaratimale_02799 <full_path to train_gujaratimale_02799.wav>
 train_gujaratimale_02800 <full_path_to train_gujaratimale_02800.wav>
 
@@ -21,6 +23,7 @@ train_hindimale_00001 /tts/utkarsh/tts_database_22050Hz/Hindi/mono/male/train_hi
 
 
 **utt2spk**:
+
 train_gujaratimale_02799 gujaratimale
 train_gujaratimale_02800 gujaratimale
 
@@ -38,6 +41,7 @@ spk2utt will look like:
 gujaratimale train_gujaratimale_02799 train_gujaratimale_02800 ...
 
 Check if data is in correct format:
+
 `utils/validate_data_dir.sh --no-feats data/train`
 
 Remove faulty file names from all 4 files in data/train folder

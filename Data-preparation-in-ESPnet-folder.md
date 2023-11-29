@@ -1,6 +1,7 @@
 In the current working directory
 
 mkdir data
+
 mkdir data/train
 
 In data/train, create the following 4 files (Kaldi style): **text, wav.scp, utt2spk, spk2utt**

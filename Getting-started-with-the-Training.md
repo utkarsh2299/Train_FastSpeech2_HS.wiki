@@ -6,4 +6,4 @@ An overview of the training has been given in the [Readme.md](https://github.com
 
 Please look for more details on the side space.
 
-![bg_wrds](https://github.com/utkarsh2299/Train_FastSpeech2_HS/assets/43784488/1e772f5b-1895-49c6-8962-7e24cc951b63)
+![output-onlinepngtools](https://github.com/utkarsh2299/Train_FastSpeech2_HS/assets/43784488/c1db0287-11a9-496b-b0cb-0336d83bd3ef)

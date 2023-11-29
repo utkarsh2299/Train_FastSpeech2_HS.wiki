@@ -4,7 +4,7 @@ In the current working directory
 
 `mkdir data/train`
 
-In _data/train_, create the following 4 files (Kaldi style): **text, wav.scp, utt2spk, spk2utt**
+In _data/train_, using the below scripts in each section, create the following 4 files (Kaldi style): **text, wav.scp, utt2spk, spk2utt**
 
 **text** (example of character-based text shown):
 

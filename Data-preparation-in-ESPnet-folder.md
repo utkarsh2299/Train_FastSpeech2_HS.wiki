@@ -1,10 +1,10 @@
 In the current working directory
 
-mkdir data
+`mkdir data`
 
-mkdir data/train
+`mkdir data/train`
 
-In data/train, create the following 4 files (Kaldi style): **text, wav.scp, utt2spk, spk2utt**
+In _data/train_, create the following 4 files (Kaldi style): **text, wav.scp, utt2spk, spk2utt**
 
 **text** (example of character-based text shown):
 train_gujaratimale_02799 ગામા રે રેડિયેશન વડે તેમણે ટીન પેકડ ફુડને સ્ટરીલાઈઝ કર્યા.
